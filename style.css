@@ -1,0 +1,119 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+}
+.container{
+    width: 100%;
+    max-width: 1440px;
+    margin: auto;
+}
+
+.hedr-sec{
+    display: flex;
+    background-color:#E7EBEB;
+    
+    align-items: center;
+    
+
+}
+.hdr-in{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    p
+    margin: 25px 32px;
+}
+.hdr-nav a{
+    color: #000;
+}
+.hdr-nav ul li{
+    font-size: 20px;
+    font-weight: 400;
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    text-transform: capitalize;
+    margin: 0 20px 0 20px;
+    
+}
+.hdr-logo{
+    margin: 0;
+    padding: 0;
+}
+span{
+    color: red;
+}
+.banner{
+    background-image: url(./banner.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 320px;
+    margin-bottom: 50px;
+}
+.bnr-txt{
+    color: #F5F5F5;
+    padding-bottom: 20px;
+}
+.t1{
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.6;
+    display: block;
+}
+.t2{
+    display: block;
+    font-size: 70px;
+    line-height: 1.2;
+}
+.t3{
+    font-size: 100px;
+    
+}
+.btn-in{
+    
+    font-size: 22px;
+    font-weight: 500;
+    display: inline-block;
+    color:#FFFFFF;
+    background-color: #FF0000;
+    border-radius: 50px;
+    padding: 25px 62px;
+    text-align: center;
+    line-height: 1;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+}
+
+
+.tech-Z{
+    display: flex;
+    margin: 0 70px;
+}
+.block{
+    padding: 0 100px;
+    text-align: center;
+    justify-content: space-between;
+    letter-spacing: 1px;
+}
+.block h4{
+    padding: 10px 0;
+}
+.icons-sec{
+    background-color: #ECFFFF;
+    padding: 30px;
+
+}
+.icons-para p{
+    font-size: 35px;
+    font-weight: 100;
+    text-align: center;
+    padding: 40px 0;
+
+}
+.icons{
+    he
+
+}
